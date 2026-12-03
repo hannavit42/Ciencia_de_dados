@@ -11,7 +11,7 @@ Exercícios e projetos da disciplina de Ciência de Dados, organizados por unida
 | `aula_pratica_01/` | `exercicio_aula01.ipynb` (aula 1: ferramentas, ambiente e versionamento) e `exercicio_aula02.ipynb` (aula 2: introdução aos dados tabulares) |
 | `aula_pratica_02/` | `exercicio_aula_03.ipynb` (aula 3: análise de vendas do Online Retail) |
 | `Tarefa_Unidade_1/` | Atividade prática com a base de imóveis de São Paulo |
-| `Professores_ufrn/` | Projeto próprio: análise exploratória dos docentes da UFRN (tem README próprio) |
+| `Professores_ufrn/` | Projeto próprio: análise exploratória dos docentes da UFRN |
 
 ### Unidade_02
 
@@ -62,3 +62,6 @@ Fornecidas nos materiais da disciplina. Devem ficar em `Unidade_02/data/` com es
 **TCGA-BRCA (aula 11).** Já está no repositório, em `Unidade_02/data/tcga/`. O script `preparar_dados.py` mostra como os arquivos foram gerados.
 
 **Docentes da UFRN.** Instruções no README de `Unidade_01/Professores_ufrn/`.
+
+Transparência sobre uso de IA:
+Foi utilizado a IA Claude para revisar a organização do código, tirar dúvidas do conteúdo e criar o readme.
