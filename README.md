@@ -2,6 +2,48 @@
 
 Exercícios e projetos da disciplina de Ciência de Dados, organizados por unidade.
 
+**Aluna:** Hanna Vitória de Oliveira Silva
+**Matrícula:** 20260040696
+
+## Sumário
+
+- [Unidade_01](Unidade_01/)
+  - [Aulas 1 e 2: ferramentas, ambiente, versionamento e dados tabulares](Unidade_01/aula_pratica_01/)
+  - [Aula 3: análise de vendas do Online Retail](Unidade_01/aula_pratica_02/)
+  - [Tarefa da Unidade 1: imóveis de São Paulo](Unidade_01/Tarefa_Unidade_1/)
+  - [Projeto próprio: docentes da UFRN](Unidade_01/Professores_ufrn/)
+- [Unidade_02](Unidade_02/)
+  - [Aula 6: imputação e normalização de dados](Unidade_02/aula_pratica_06/)
+  - [Aula 7: inferência estatística](Unidade_02/aula_pratica_07/)
+  - [Aula 8: testes paramétricos](Unidade_02/aula_pratica_08/)
+  - [Aula 9: testes não paramétricos](Unidade_02/aula_pratica_09/)
+  - [Aula 10: regressão linear](Unidade_02/aula_pratica_10/)
+  - [Aula 11: aprendizado não supervisionado](Unidade_02/aula_pratica_11/)
+- [Como executar](#como-executar)
+- [Dados](#dados)
+
+## Organização do repositório
+
+```
+Unidade_01/
+├── aula_pratica_01/
+│   ├── exercicio_aula01.ipynb
+│   └── exercicio_aula02.ipynb
+├── aula_pratica_02/
+│   └── exercicio_aula_03.ipynb
+├── Tarefa_Unidade_1/
+├── Professores_ufrn/
+└── data/                 (não versionada)
+Unidade_02/
+├── aula_pratica_06/ ... aula_pratica_11/
+└── data/
+    └── tcga/             (única pasta de dados versionada)
+requirements.txt
+README.md
+```
+
+Cada unidade tem sua pasta, e dentro dela cada aula prática fica em uma subpasta própria com os notebooks daquela aula. Os nomes de pastas e arquivos seguem um padrão sem espaços, acentos ou caracteres especiais. Os commits foram feitos ao longo das aulas, conforme cada tarefa era concluída, para manter o histórico do desenvolvimento.
+
 ## Conteúdo
 
 ### Unidade_01
@@ -43,9 +85,9 @@ As pastas `data/` não são versionadas, com exceção de `Unidade_02/data/tcga/
 
 **Online Retail (Unidade_01, aulas 2 e 3).**
 Dataset Online Retail (UCI Machine Learning Repository, id 352).
-Licenca CC BY 4.0. Citacao: Chen, D. (2015). Online Retail. UCI.
+Licença CC BY 4.0. Citação: Chen, D. (2015). Online Retail. UCI.
 Download: https://archive.ics.uci.edu/dataset/352/online+retail
-Apos baixar, descompacte em `Unidade_01/data/` e renomeie para `online_retail.xlsx`.
+Após baixar, descompacte em `Unidade_01/data/` e renomeie para `online_retail.xlsx`.
 
 **Bases da Unidade_02 (aulas 6 a 9).**
 Fornecidas nos materiais da disciplina. Devem ficar em `Unidade_02/data/` com estes nomes:
@@ -63,5 +105,6 @@ Fornecidas nos materiais da disciplina. Devem ficar em `Unidade_02/data/` com es
 
 **Docentes da UFRN.** Instruções no README de `Unidade_01/Professores_ufrn/`.
 
-Transparência sobre uso de IA:
-Foi utilizado a IA Claude para revisar a organização do código, tirar dúvidas do conteúdo e criar o readme.
+## Transparência sobre uso de IA
+
+Foi utilizada a IA Claude para revisar a organização do código, tirar dúvidas do conteúdo e criar o README.
